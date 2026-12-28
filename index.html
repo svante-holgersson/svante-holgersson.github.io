@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Svante Holgersson</title>
 
   <style>
@@ -60,47 +61,85 @@
       font-size: 16px;
     }
 
+    .nav-img {
+      height: 60px;
+      width: auto;
+      object-fit: contain;
+    }
+
     .hero {
       text-align: center;
       padding: 60px 20px;
     }
 
-    /* RUTOR */
-    .grid {
-      display: flex;
-      flex-direction: row;
-      justify-content: center;
-      gap: 20px;
-      padding: 60px 20px;
-    }
+    /* ONGOING THESIS */
 
-    .box {
-      width: 220px;
-      height: 160px;
-      border: 1px solid black;
-      background: white;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-      align-items: center;
-      text-align: center;
-    }
-
-    .box h3 {
-      margin: 0;
+    .thesis {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px 30px 80px;
+      text-align: left;
       font-size: 18px;
+      line-height: 1.6;
     }
 
-    .box p {
-      margin-top: 8px;
-      font-size: 14px;
+    .thesis h2 {
+      font-size: 26px;
+      margin-top: 0;
+      margin-bottom: 18px;
     }
 
-    .nav-img {
-      height: 60px;
-      width: auto;
-      object-fit: contain;
+    .thesis-title {
+      font-size: 21px;
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+
+    .thesis p {
+      margin: 0 0 16px;
+    }
+
+    .thesis a {
+      color: RoyalBlue;
+      text-decoration: none;
+    }
+
+    .thesis a:hover {
+      text-decoration: underline;
+    }
+
+    .thesis-people {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 30px;
+      margin-bottom: 16px;
+    }
+
+    .keywords {
+      font-size: 17px;
+    }
+
+    /* MOBILANPASSNING */
+
+    @media (max-width: 700px) {
+      .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 15px 20px;
+        gap: 15px;
+      }
+
+      .nav-left-space {
+        width: auto;
+      }
+
+      .hero {
+        padding: 40px 20px;
+      }
+
+      .thesis {
+        padding: 20px 20px 60px;
+      }
     }
   </style>
 </head>
@@ -113,7 +152,7 @@
 
 <div class="navbar">
   <div class="nav-left-space">
-    <img src="IMG_1858.jpeg" class="nav-img">
+    <img src="IMG_1858.jpeg" class="nav-img" alt="">
   </div>
 
   <a href="papers.html">Research</a>
@@ -127,31 +166,55 @@
   <p>Here you find information about my research and ongoing work.</p>
 </div>
 
-<div class="grid">
-  <div class="box">
-    <h3>Ongoing Research</h3>
-    <p> Här undersöks vilket samband som finns
-      mellan förändringar i finansiell prestation och tonaliteten i VD-ord hos stora svenska börs-
-      bolag.</p>
+<section class="thesis">
+
+  <h2>Ongoing Thesis</h2>
+
+  <p class="thesis-title">
+    Sequential Testing for Mean Reversion: Information Loss under
+    Discrete Observation
+  </p>
+
+  <p>
+    I study how discrete observation affects Bayesian tests of mean
+    reversion in an Ornstein–Uhlenbeck model for the price spread
+    between two assets. The optimal stopping problem balances the
+    cost of waiting against the risk of a wrong decision. Its free
+    boundary separates states in which it is optimal to stop from
+    those in which further observation is worthwhile. The project
+    includes numerical approximation of stopping rules and Monte
+    Carlo validation.
+  </p>
+
+  <div class="thesis-people">
+    <span>
+      Supervisor:
+      <a href="https://www.uu.se/en/contact-and-organisation/staff?query=N94-1986"
+         target="_blank" rel="noopener noreferrer">
+        Professor Kaj Nyström
+      </a>
+    </span>
+
+    <span>
+      Subject reviewer:
+      <a href="https://www.uu.se/en/contact-and-organisation/staff?query=N2-920"
+         target="_blank" rel="noopener noreferrer">
+        Professor Erik Ekström
+      </a>
+    </span>
   </div>
 
-  <div class="box">
-    <h3><a href="https://uu.diva-portal.org/smash/record.jsf?dswid=4351&pid=diva2%3A1981821&c=3&searchType=UNDERGRADUATE&language=sv&query=&af=%5B%5D&aq=%5B%5B%7B%22freeText%22%3A%22damsgaard%22%7D%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D&noOfRows=50&sortOrder=author_sort_asc&sortOrder2=title_sort_asc&onlyFullText=false&sf=all" target="_blank">Spin polarization models</a> </h3>
-    <p>See how Spin Polarization in Chiral Molecules within a One-
-      Particle System with Spin–Orbit Coupling and Light-
-      Induced Perturbations change!</p>
-  </div>
+  <p class="keywords">
+    <strong>Keywords:</strong>
+    <em>
+      Financial mathematics, stochastic analysis, optimal stopping,
+      free boundary problems, partial differential equations,
+      Bayesian sequential hypothesis testing, Ornstein–Uhlenbeck
+      processes, numerical methods.
+    </em>
+  </p>
 
-  <div class="box">
-    <h3>Financial Mathematics</h3>
-    <p></p>
-  </div>
-
-  <div class="box">
-    <h3>Don't miss</h3>
-    <p>Här skulle stått något jag inte skrivit än, var god läs det inte!</p>
-  </div>
-</div>
+</section>
 
 </body>
 </html>
